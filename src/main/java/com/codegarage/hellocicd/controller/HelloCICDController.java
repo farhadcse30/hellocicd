@@ -7,6 +7,6 @@ public class HelloCICDController {
 
     @GetMapping
     public String hello() {
-        return "Hello CICD!";
+        return "**Hello CICD!**";
     }
 }
